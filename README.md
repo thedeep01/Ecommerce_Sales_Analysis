@@ -57,27 +57,27 @@ Total Profit| ₹20,29,408.50
 
 1. Sales Revenue by City
 
-"Sales Revenue by City" (Visualization/sales_revenue_by_city.png)
+![Sales Revenue by City](https://github.com/thedeep01/Ecommerce_Sales_Analysis/blob/main/Visualization/sales_revenue_by_city.png?raw=true)
 
 2. Revenue by Sales Channel
 
-"Revenue by Channel" (Visualization/revenue_by_channel.png)
+![Revenue by Channel](https://github.com/thedeep01/Ecommerce_Sales_Analysis/blob/main/Visualization/revenue_by_channel.png?raw=true)
 
 3. Monthly Sales Trend
 
-"Monthly Sales Trend" (Visualization/monthly_sales_trend.png)
+![Monthly Sales Trend](https://github.com/thedeep01/Ecommerce_Sales_Analysis/blob/main/Visualization/monthly_sales_trend.png?raw=true)
 
 4. Product Sales Chart
 
-"Product Sales" (Visualization/product_sales_chart.png)
+![Product Sales](https://github.com/thedeep01/Ecommerce_Sales_Analysis/blob/main/Visualization/product_sales_chart.png?raw=true)
 
 5. Business Dashboard
 
-"Business Dashboard" (Visualization/business_dashboard.png)
+"![Business Dashboard](https://github.com/thedeep01/Ecommerce_Sales_Analysis/blob/main/Visualization/business_dashboard.png?raw=true)
 
 6. Professional Business Dashboard
 
-"Professional Business Dashboard" (Visualization/professional_business_dashboard.png)
+![Professional Business Dashboard](https://github.com/thedeep01/Ecommerce_Sales_Analysis/blob/main/Visualization/professional_business_dashboard.png?raw=true)
 
 📁 Project Structure
 
