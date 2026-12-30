@@ -53,31 +53,31 @@ Total Profit| ₹20,29,408.50
 - Highest Revenue Product: Aloe Body Lotion
 - Highest Revenue Month: December 2025
 
-📈 Project Visualizations
+📈 Project Visualization
 
 1. Sales Revenue by City
 
-"Sales Revenue by City" (Visualizations/sales_revenue_by_city.png)
+"Sales Revenue by City" (Visualization/sales_revenue_by_city.png)
 
 2. Revenue by Sales Channel
 
-"Revenue by Channel" (Visualizations/revenue_by_channel.png)
+"Revenue by Channel" (Visualization/revenue_by_channel.png)
 
 3. Monthly Sales Trend
 
-"Monthly Sales Trend" (Visualizations/monthly_sales_trend.png)
+"Monthly Sales Trend" (Visualization/monthly_sales_trend.png)
 
 4. Product Sales Chart
 
-"Product Sales" (Visualizations/product_sales_chart.png)
+"Product Sales" (Visualization/product_sales_chart.png)
 
 5. Business Dashboard
 
-"Business Dashboard" (Visualizations/business_dashboard.png)
+"Business Dashboard" (Visualization/business_dashboard.png)
 
 6. Professional Business Dashboard
 
-"Professional Business Dashboard" (Visualizations/professional_business_dashboard.png)
+"Professional Business Dashboard" (Visualization/professional_business_dashboard.png)
 
 📁 Project Structure
 
