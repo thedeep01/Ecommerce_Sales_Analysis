@@ -93,7 +93,7 @@ Ecommerce_Sales_Analysis/
 │   ├── Final_Project_Report.txt
 │   └── README.md
 │
-└── Visualizations/
+└── Visualization/
     ├── sales_revenue_by_city.png
     ├── revenue_by_channel.png
     ├── monthly_sales_trend.png
